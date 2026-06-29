@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+ 
+    <div class="container">
+        <div class="Name">
+            <h1>Weather</h1>
+        </div>
+        <div class="search-box">
+            <input type="text" placeholder="Enter City Name" id="city">
+            <button id="searchBtn">
+                Search
+            </button>
+            <button id="locationBtn"><i class="bi bi-geo-alt-fill"></i>Current Location</button>
+        </div>
+    </div>
+        <div class="main">
+            <div class="section">
+                <div class="weather">
+                    <img id="icon">
+                    <h1 id="temp">--°C</h1>
+                    <h2 id="cityName">City</h2>
+                    <p id="condition">Weather</p>
+                </div>
+            </div>
+        </div>
+        <div class="details">
+            <div class="box">
+                <h3>Humidity</h3>
+                <p id="humidity">--%</p>
+            </div>
+            <div class="box">
+                <h3>Wind</h3>
+                <p id="wind">-- km/h </p>
+                <p id="windDir">--</p>
+                
+            </div>
+            <div class="box">
+                <h3>Cloudiness</h3>
+                <p id="clouds">--%</p>
+            </div>
+
+            <div class="box">
+                <h3>Pressure</h3>
+                <p id="pressure">-- hPa</p>
+            </div>
+            <div class="info-box">
+                <h3>Rain Chance</h3>
+                <p id="rainChance">--%</p>
+                <h3>Sunset</h3>
+                <p id="sunset">--:--</p>
+                <h3>Sunrise</h3>
+                <p id="sunrise">--:--</p>
+            </div>
+        </div>
+        
+        <script src="script.js"></script>
+    </section>
+
+</body>
+
+</html>

@@ -1,0 +1,347 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+    height:100vh;
+    background:url(background.jpg);
+    background-size:cover;
+}
+
+.container{
+     width: calc(100% - 160px);
+    max-width: 1360px;
+    margin: 40px auto 0;
+   background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.2);
+    padding:15px;
+    margin-top: 40px;
+    border-radius:20px;
+    display:flex;
+    height: 60px;
+   
+    display: flex;
+    text-align: center;
+align-items: center;
+
+}
+
+.search-box{
+    display:flex;
+    gap:10px;
+}
+.Name{
+    color: #080808c1;
+    margin-left: 30px;
+    margin-right: 200px;
+}
+
+.search-box input{
+    flex:1;
+    width: 600px;
+    height:40px;
+    padding:1px;
+    border:none;
+    outline:none;
+   
+    background:#ffffff84;
+    border-radius:10px;
+    font-size:16px;
+}
+#locationBtn{
+    display: flex;
+    align-items: center;
+background-color: rgb(242, 238, 238);
+color: rgba(0, 0, 0, 0.616);
+border:1px solid #6d6e6c;
+padding: 5px;
+height: 25px;
+margin-top: 10px;
+margin-left: 20px;
+}
+
+#suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    border: 1px solid none;
+    border-radius: 0px 0px 20px 20px;
+    list-style: none;
+    z-index: 999;
+    margin-top: 4px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+#suggestions li {
+    padding: 10px 16px;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+#suggestions li:hover,
+#suggestions li.active {
+    background: #f0f4ff;
+    color: #0077ff;
+}
+
+
+.search-box {
+    position: relative;
+}
+
+.search-box button{
+
+    padding:12px 18px;
+    border:none;
+    background:#0077ff;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+
+}
+.main{ margin-top: 10px;
+      display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.section {height: 300px;
+    width: 500px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.details {
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+   margin-top: 60px;
+    height: 200px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.box {  
+
+    height: 260px;
+    width: 19%;           
+    background: #f5f5f589;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;    
+}
+
+h3{color: #333;
+    margin-top: 20px;
+    font-size: 1.7rem;
+}
+p{
+margin-top: 30px;
+font-size: 1.4rem;
+}
+
+.info-box{
+    height: 260px;
+    width: 18%;           
+        background: #f5f5f589;
+
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;   
+}
+.info-box h3 {
+    margin-top: 6px;
+    font-size: 1rem;
+}
+
+.info-box p{
+    font-weight: 10;
+    margin-top: 7px;
+    font-size:1.7rem ;
+}
+
+.box,
+.info-box{
+
+    transition:.3s linear;
+
+}
+
+.box:hover,
+.info-box:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+
+}
+#temp{
+
+    font-size:70px;
+
+    font-weight:700;
+
+    color:white;
+
+}
+
+#cityName{
+margin-top: 0%;
+    color:white;
+
+}
+
+#condition{
+margin-top: 0%;
+    color:#fffdfd;
+
+}
+/* ── Responsive: Tablet (≤ 900px) ─────────────────── */
+@media (max-width: 900px) {
+   
+    .container {
+        width: 95%;
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 14px 16px;
+        gap: 10px;
+    }
+
+    .Name {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .search-box {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .search-box input {
+        width: 100%;
+        flex: 1 1 100%;
+    }
+
+    #searchBtn {
+        flex: 1;
+    }
+
+    #locationBtn {
+        flex: 1;
+        margin-left: 0;
+        margin-top: 0;
+        height: 38px;
+        justify-content: center;
+    }
+
+    .details {
+        flex-wrap: wrap;
+        height: auto;
+        gap: 12px;
+        margin-top: 30px;
+    }
+
+    .box {
+        width: 47%;
+        height: auto;
+        padding: 20px 15px;
+    }
+
+    .info-box {
+        width: 47%;
+        height: auto;
+    }
+}
+
+/* ── Responsive: Mobile (≤ 500px) ─────────────────── */
+@media (max-width: 500px) {
+    body {
+        background: url(mediabackground.png);
+        background-size: cover;
+        background-position: center;
+    }
+    .container {
+        width: 95%;
+        margin-top: 20px;
+    }
+
+    .Name h1 {
+        font-size: 1.3rem;
+    }
+
+    .search-box input {
+        font-size: 14px;
+    }
+
+    #searchBtn,
+    #locationBtn {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+
+    .section {
+        width: 100%;
+        height: auto;
+    }
+
+    #temp {
+        font-size: 50px;
+    }
+
+    #cityName {
+        font-size: 1.1rem;
+    }
+
+    #condition {
+        font-size: 0.9rem;
+    }
+
+    .details {
+        flex-direction: column;
+        align-items: center;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .box,
+    .info-box {
+        width: 92%;
+        height: auto;
+    }
+
+    h3 {
+        font-size: 1.2rem;
+        margin-top: 12px;
+    }
+
+    p {
+        font-size: 1.1rem;
+        margin-top: 10px;
+    }
+
+    .info-box h3 {
+        font-size: 0.85rem;
+        margin-top: 8px;
+    }
+
+    .info-box p {
+        font-size: 1.3rem;
+        margin-top: 5px;
+    }
+}
+
+
